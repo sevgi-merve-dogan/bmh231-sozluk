@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS, internette girmek istediğimiz sitelerin adreslerini bulmamızı sağlayan bir sistemdir. Site adını yazdığımızda DNS bu sitenin IP adresini bulur ve siteye ulaşmamızı sağlar.",
+    "ornek": "Google'a girmek için google.com yazarız, DNS onun IP adresini bulur. Yani DNS, internetin telefon rehberi gibidir."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "HTTP, internet üzerinde tarayıcı ile web sitelerinin sunucuları arasında bilgi alışverişi yapılmasını sağlayan iletişim kuralıdır.",
+    "ornek": "Google'a girdiğimizde tarayıcımız sunucuya istek gönderir ve sunucu da bize web sayfasını gönderir."
+  },
+  {
+    "id": 3,
+    "terim": "Sunucu",
+    "ingilizce": "Server",
+    "hafta": 3,
+    "tanim": "Diğer bilgisayarlara veya kullanıcılara hizmet veren bilgisayardır.",
+    "ornek": "Bir internet sitesine fotoğraf yüklediğimizde sunucu bu fotoğrafı saklar ve gerektiğinde tekrar görüntülememizi sağlar."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yaptığımız kod değişikliklerini kaydetmemizi sağlar.",
+    "ornek": "Bir web sitesinin renklerini değiştirdik ve yeni bir buton ekledik. Bu değişiklikleri kaybetmemek için commit yaparak kaydederiz."
+  },
+  {
+    "id": 5,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Yazdığımız kodları ve projeyle ilgili dosyaları sakladığımız yerdir.",
+    "ornek": "Bir web sitesi yapıyorsak HTML, CSS ve JavaScript dosyalarımızı aynı Git deposunda saklayabiliriz."
+  },
+  {
+    "id": 6,
+    "terim": "Push",
+    "ingilizce": "Push",
+    "hafta": 4,
+    "tanim": "Bilgisayarımızda yaptığımız commitleri GitHub'a göndermemizi sağlar.",
+    "ornek": "Projemizde değişiklik yaptık ve commit ettik. Push yaparak bu değişiklikleri GitHub'a yükleriz."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic tag",
+    "hafta": 5,
+    "tanim": "HTML'de sayfanın hangi bölümünün ne işe yaradığını anlatan etiketlerdir.",
+    "ornek": "<header> sayfanın üst kısmını, <nav> menüyü, <main> ana içeriği, <footer> ise sayfanın alt kısmını oluşturur."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS selector",
+    "hafta": 5,
+    "tanim": "CSS'te hangi HTML elemanına şekil veya renk vereceğimizi seçmemizi sağlar.",
+    "ornek": "Bir başlığın rengini değiştirmek istiyorsak CSS ile o başlığı seçeriz."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "JavaScript'in HTML sayfasındaki elemanlara ulaşmasını sağlar.",
+    "ornek": "Sayfadaki bir butona tıklanınca yazının değişmesini sağlayabiliriz."
+  },
+  {
+    "id": 10,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Bir işi tekrar tekrar yazmak yerine bir kez yazıp istediğimiz zaman kullanmamızı sağlar.",
+    "ornek": "Toplama işlemi yapan bir fonksiyonu farklı sayılarla tekrar kullanabiliriz."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri düzenli bir şekilde saklamak ve aktarmak için kullanılan bir formattır.",
+    "ornek": "Bir öğrencinin adı, yaşı ve okulunu JSON içinde tutabiliriz."
+  },
+  {
+    "id": 12,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki farklı programın birbiriyle iletişim kurmasını sağlar.",
+    "ornek": "Bir hava durumu uygulaması API sayesinde hava durumu bilgilerini başka bir sistemden alabilir."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch",
+    "ingilizce": "Fetch",
+    "hafta": 7,
+    "tanim": "JavaScript'te başka bir yerden veri almamızı sağlar.",
+    "ornek": "Bir internet sitesinden hava durumu bilgilerini çekmek için fetch kullanabiliriz."
+  },
+  {
+    "id": 14,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Bir uygulama veya web sitesi yaparken işimizi kolaylaştıran hazır bir yapıdır.",
+    "ornek": "Her şeyi sıfırdan yazmak yerine hazır özelliklerden yararlanabiliriz."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir web sayfasını küçük parçalara ayırmamızı sağlar.",
+    "ornek": "Bir sayfadaki menüyü bir kez hazırlayıp farklı sayfalarda tekrar kullanabiliriz."
+  }
+]
