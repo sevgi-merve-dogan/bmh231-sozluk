@@ -1,5 +1,13 @@
-# bmh231-sozluk
+# BMH231 Kavram Sözlüğü
 
-Sevgi Merve Doğan - 16008125050
+BMH231 Web Programlama dersinde öğrendiğimiz kavramları tanım ve örnekleriyle gösteren bir site.
 
-Bu depo, BMH231 Web Programlama dersi için hazırladığım kavram sözlüğü projesi. Derste gördüğümüz HTTP, Git, HTML, CSS, JSON gibi kavramları kendi cümlelerimle ve günlük hayattan örneklerle anlatmaya çalıştım. Amacım, konuları tekrar ederken hızlıca bakabileceğim, aranabilen ve haftalara göre ayrılmış sade bir site oluşturmak.
+**Site adresi:** https://sevgi-merve-dogan.github.io/bmh231-sozluk/
+
+## Dosyalar
+
+- `index.html` – sitenin ana sayfası
+- `stil.css` – sayfanın tasarımı
+- `kavramlar.json` – 25 kavramın listesi
+
+Hazırlayan: Sevgi Merve Doğan – 16008125050
