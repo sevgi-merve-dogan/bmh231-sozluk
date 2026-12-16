@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Bir web sayfasını küçük parçalara ayırmamızı sağlar.",
     "ornek": "Bir sayfadaki menüyü bir kez hazırlayıp farklı sayfalarda tekrar kullanabiliriz."
+  },
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın kullanıcının tarayıcısında JavaScript ile oluşturulmasıdır. Sunucu önce boş bir sayfa gönderir, içeriği tarayıcı doldurur.",
+    "ornek": "Bir sosyal medya sitesine girdiğimizde önce boş bir sayfa gelir, sonra gönderiler JavaScript ile ekrana yüklenir."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın her istekte sunucuda hazırlanıp tarayıcıya hazır HTML olarak gönderilmesidir.",
+    "ornek": "Bir haber sitesine girdiğimizde sunucu son haberleri sayfaya koyar ve bize hazır sayfayı gönderir."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların site yayına alınmadan önce bir kez oluşturulup hazır HTML dosyaları olarak saklanmasıdır.",
+    "ornek": "Bir blog sitesindeki yazılar önceden HTML dosyası olarak hazırlanır ve herkes aynı hazır sayfayı görür."
+  },
+  {
+    "id": 19,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "React gibi bir framework'ün üzerine kurulan ve sayfa yönlendirme, SSR gibi özellikleri hazır sunan daha büyük bir yapıdır.",
+    "ornek": "Next.js, React üzerine kurulmuş bir metaframework'tür. Sayfaları sunucuda hazırlamayı kolaylaştırır."
+  },
+  {
+    "id": 20,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Bir sitenin kullanıcının görmediği, sunucuda çalışan kısmıdır. Verileri işler ve saklar.",
+    "ornek": "Bir siteye giriş yaptığımızda şifremizin doğru olup olmadığını backend kontrol eder."
+  },
+  {
+    "id": 21,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'i tarayıcı dışında, örneğin sunucuda çalıştırmamızı sağlayan bir ortamdır.",
+    "ornek": "Node.js sayesinde JavaScript ile basit bir web sunucusu yazabiliriz."
+  },
+  {
+    "id": 22,
+    "terim": "npm",
+    "ingilizce": "Node Package Manager",
+    "hafta": 11,
+    "tanim": "Node.js projelerinde başkalarının yazdığı hazır paketleri indirip kullanmamızı sağlayan paket yöneticisidir.",
+    "ornek": "npm install express komutunu yazarak Express paketini projemize ekleriz."
+  },
+  {
+    "id": 23,
+    "terim": "Express",
+    "ingilizce": "Express",
+    "hafta": 11,
+    "tanim": "Node.js ile kolayca web sunucusu ve API yazmamızı sağlayan bir framework'tür.",
+    "ornek": "Express ile birkaç satır kodla /kavramlar adresine gelen isteğe JSON verisi döndüren bir sunucu yazabiliriz."
+  },
+  {
+    "id": 24,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Verileri düzenli bir şekilde saklayan ve gerektiğinde bulmamızı sağlayan sistemdir.",
+    "ornek": "Bir okulun öğrenci bilgileri veritabanında tutulur. İstediğimiz öğrencinin bilgilerini oradan çekebiliriz."
+  },
+  {
+    "id": 25,
+    "terim": "Uç nokta",
+    "ingilizce": "Endpoint",
+    "hafta": 11,
+    "tanim": "Bir API'de belli bir işi yapan ve istek gönderdiğimiz adrestir.",
+    "ornek": "/api/kavramlar adresine istek gönderdiğimizde sunucu bize kavramların listesini verir. Bu adres bir uç noktadır."
   }
 ]
