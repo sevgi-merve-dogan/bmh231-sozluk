@@ -64,7 +64,11 @@ function filtrele() {
         return terim.includes(aranan) || tanim.includes(aranan);
     });
 
-    durum.textContent = sonuc.length + " kavram gösteriliyor";
+    if (sonuc.length == 0) {
+        durum.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durum.textContent = sonuc.length + " kavram gösteriliyor";
+    }
 
     kartlariCiz(sonuc);
 }
