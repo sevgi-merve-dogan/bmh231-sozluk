@@ -1,6 +1,7 @@
 let kavramlar = [];
 
 const durum = document.getElementById("durum");
+const kartlar = document.getElementById("kartlar");
 
 async function kavramlariYukle() {
     durum.textContent = "Kavramlar yükleniyor...";
@@ -10,9 +11,47 @@ async function kavramlariYukle() {
         if (!yanit.ok) throw new Error("HTTP " + yanit.status);
         kavramlar = await yanit.json();
         durum.textContent = "";
+        kartlariCiz(kavramlar);
     } catch (hata) {
         durum.textContent = "Kavramlar yüklenemedi, lütfen sayfayı yenileyin. (" + hata.message + ")";
     }
+}
+
+function kartlariCiz(liste) {
+    kartlar.innerHTML = "";
+
+    liste.forEach(function (kavram) {
+        const kart = document.createElement("article");
+        kart.className = "kart";
+
+        const baslik = document.createElement("h2");
+        baslik.textContent = kavram.terim + " ";
+
+        const ingilizce = document.createElement("span");
+        ingilizce.className = "ingilizce";
+        ingilizce.textContent = kavram.ingilizce;
+        baslik.appendChild(ingilizce);
+
+        const etiket = document.createElement("p");
+        etiket.className = "etiket";
+        etiket.textContent = "Hafta " + kavram.hafta;
+
+        const tanim = document.createElement("p");
+        tanim.textContent = kavram.tanim;
+
+        const ornek = document.createElement("p");
+        ornek.className = "ornek";
+        const kalin = document.createElement("strong");
+        kalin.textContent = "Örnek: ";
+        ornek.appendChild(kalin);
+        ornek.append(kavram.ornek);
+
+        kart.appendChild(baslik);
+        kart.appendChild(etiket);
+        kart.appendChild(tanim);
+        kart.appendChild(ornek);
+        kartlar.appendChild(kart);
+    });
 }
 
 kavramlariYukle();
