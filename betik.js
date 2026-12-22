@@ -64,6 +64,8 @@ function filtrele() {
         return terim.includes(aranan) || tanim.includes(aranan);
     });
 
+    durum.textContent = sonuc.length + " kavram gösteriliyor";
+
     kartlariCiz(sonuc);
 }
 
