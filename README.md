@@ -8,6 +8,6 @@ BMH231 Web Programlama dersinde öğrendiğimiz kavramları tanım ve örnekleri
 
 - `index.html` – sitenin ana sayfası
 - `stil.css` – sayfanın tasarımı
-- `kavramlar.json` – 25 kavramın listesi
+- `kavramlar.json` – 30 kavramın listesi
 
 Hazırlayan: Sevgi Merve Doğan – 16008125050

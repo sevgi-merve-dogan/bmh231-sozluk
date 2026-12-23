@@ -105,6 +105,22 @@
   },
   {
     "id": 14,
+    "terim": "Durum kodu",
+    "ingilizce": "Status code",
+    "hafta": 8,
+    "tanim": "Sunucunun isteğimize verdiği cevabın sonucunu anlatan üç haneli sayıdır. 2 ile başlayanlar başarılı, 4 ile başlayanlar istemci hatası, 5 ile başlayanlar sunucu hatası demektir.",
+    "ornek": "Olmayan bir sayfaya girmeye çalıştığımızda sunucu 404 kodunu gönderir."
+  },
+  {
+    "id": 15,
+    "terim": "Duyarlı tasarım",
+    "ingilizce": "Responsive design",
+    "hafta": 8,
+    "tanim": "Bir web sayfasının telefon, tablet ve bilgisayar gibi farklı ekran boyutlarına uyum sağlamasıdır.",
+    "ornek": "Bilgisayarda yan yana duran kartlar telefonda alt alta gelir."
+  },
+  {
+    "id": 16,
     "terim": "Framework",
     "ingilizce": "Framework",
     "hafta": 9,
@@ -112,7 +128,7 @@
     "ornek": "Her şeyi sıfırdan yazmak yerine hazır özelliklerden yararlanabiliriz."
   },
   {
-    "id": 15,
+    "id": 17,
     "terim": "Bileşen",
     "ingilizce": "Component",
     "hafta": 9,
@@ -120,7 +136,7 @@
     "ornek": "Bir sayfadaki menüyü bir kez hazırlayıp farklı sayfalarda tekrar kullanabiliriz."
   },
   {
-    "id": 16,
+    "id": 18,
     "terim": "CSR",
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
@@ -128,7 +144,7 @@
     "ornek": "Bir sosyal medya sitesine girdiğimizde önce boş bir sayfa gelir, sonra gönderiler JavaScript ile ekrana yüklenir."
   },
   {
-    "id": 17,
+    "id": 19,
     "terim": "SSR",
     "ingilizce": "Server-Side Rendering",
     "hafta": 10,
@@ -136,7 +152,7 @@
     "ornek": "Bir haber sitesine girdiğimizde sunucu son haberleri sayfaya koyar ve bize hazır sayfayı gönderir."
   },
   {
-    "id": 18,
+    "id": 20,
     "terim": "SSG",
     "ingilizce": "Static Site Generation",
     "hafta": 10,
@@ -144,7 +160,7 @@
     "ornek": "Bir blog sitesindeki yazılar önceden HTML dosyası olarak hazırlanır ve herkes aynı hazır sayfayı görür."
   },
   {
-    "id": 19,
+    "id": 21,
     "terim": "Metaframework",
     "ingilizce": "Metaframework",
     "hafta": 10,
@@ -152,7 +168,7 @@
     "ornek": "Next.js, React üzerine kurulmuş bir metaframework'tür. Sayfaları sunucuda hazırlamayı kolaylaştırır."
   },
   {
-    "id": 20,
+    "id": 22,
     "terim": "Backend",
     "ingilizce": "Backend",
     "hafta": 11,
@@ -160,7 +176,7 @@
     "ornek": "Bir siteye giriş yaptığımızda şifremizin doğru olup olmadığını backend kontrol eder."
   },
   {
-    "id": 21,
+    "id": 23,
     "terim": "Node.js",
     "ingilizce": "Node.js",
     "hafta": 11,
@@ -168,7 +184,7 @@
     "ornek": "Node.js sayesinde JavaScript ile basit bir web sunucusu yazabiliriz."
   },
   {
-    "id": 22,
+    "id": 24,
     "terim": "npm",
     "ingilizce": "Node Package Manager",
     "hafta": 11,
@@ -176,7 +192,7 @@
     "ornek": "npm install express komutunu yazarak Express paketini projemize ekleriz."
   },
   {
-    "id": 23,
+    "id": 25,
     "terim": "Express",
     "ingilizce": "Express",
     "hafta": 11,
@@ -184,7 +200,7 @@
     "ornek": "Express ile birkaç satır kodla /kavramlar adresine gelen isteğe JSON verisi döndüren bir sunucu yazabiliriz."
   },
   {
-    "id": 24,
+    "id": 26,
     "terim": "Veritabanı",
     "ingilizce": "Database",
     "hafta": 11,
@@ -192,11 +208,35 @@
     "ornek": "Bir okulun öğrenci bilgileri veritabanında tutulur. İstediğimiz öğrencinin bilgilerini oradan çekebiliriz."
   },
   {
-    "id": 25,
+    "id": 27,
     "terim": "Uç nokta",
     "ingilizce": "Endpoint",
     "hafta": 11,
     "tanim": "Bir API'de belli bir işi yapan ve istek gönderdiğimiz adrestir.",
     "ornek": "/api/kavramlar adresine istek gönderdiğimizde sunucu bize kavramların listesini verir. Bu adres bir uç noktadır."
+  },
+  {
+    "id": 28,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "İlişkisel veritabanlarından veri okumak, eklemek, güncellemek ve silmek için kullanılan dildir.",
+    "ornek": "SELECT terim FROM kavramlar WHERE hafta = 7; yazdığımızda 7. haftanın kavramları gelir."
+  },
+  {
+    "id": 29,
+    "terim": "Birincil anahtar",
+    "ingilizce": "Primary key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki her satırı tek başına tanımlayan ve tekrar edemeyen sütundur.",
+    "ornek": "Öğrenci tablosunda öğrenci numarası birincil anahtar olabilir, çünkü iki öğrencinin numarası aynı olamaz."
+  },
+  {
+    "id": 30,
+    "terim": "NoSQL",
+    "ingilizce": "Not only SQL",
+    "hafta": 12,
+    "tanim": "Verileri tablo dışında, örneğin JSON benzeri belgeler şeklinde saklayan veritabanlarının ortak adıdır.",
+    "ornek": "MongoDB bir NoSQL veritabanıdır. Her kaydın alanları birbirinden farklı olabilir."
   }
 ]
