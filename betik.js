@@ -1,8 +1,10 @@
 let kavramlar = [];
+let secilenHafta = "Tümü";
 
 const durum = document.getElementById("durum");
 const kartlar = document.getElementById("kartlar");
 const arama = document.getElementById("arama");
+const dugmeler = document.querySelectorAll(".haftalar button");
 
 async function kavramlariYukle() {
     durum.textContent = "Kavramlar yükleniyor...";
@@ -61,7 +63,9 @@ function filtrele() {
     const sonuc = kavramlar.filter(function (kavram) {
         const terim = kavram.terim.toLocaleLowerCase("tr");
         const tanim = kavram.tanim.toLocaleLowerCase("tr");
-        return terim.includes(aranan) || tanim.includes(aranan);
+        const aramaUygun = terim.includes(aranan) || tanim.includes(aranan);
+        const haftaUygun = secilenHafta == "Tümü" || secilenHafta == "Hafta " + kavram.hafta;
+        return aramaUygun && haftaUygun;
     });
 
     if (sonuc.length == 0) {
@@ -74,5 +78,12 @@ function filtrele() {
 }
 
 arama.addEventListener("input", filtrele);
+
+dugmeler.forEach(function (dugme) {
+    dugme.addEventListener("click", function () {
+        secilenHafta = dugme.textContent;
+        filtrele();
+    });
+});
 
 kavramlariYukle();
