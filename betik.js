@@ -82,6 +82,10 @@ arama.addEventListener("input", filtrele);
 dugmeler.forEach(function (dugme) {
     dugme.addEventListener("click", function () {
         secilenHafta = dugme.textContent;
+        dugmeler.forEach(function (d) {
+            d.classList.remove("secili");
+        });
+        dugme.classList.add("secili");
         filtrele();
     });
 });
