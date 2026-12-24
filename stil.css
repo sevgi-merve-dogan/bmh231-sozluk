@@ -24,8 +24,18 @@ nav input {
     max-width: 100%;
 }
 
+.haftalar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 button {
     padding: 5px 10px;
+}
+
+#durum {
+    padding: 0 20px;
 }
 
 .secili {
