@@ -43,15 +43,27 @@ function kartlariCiz(liste) {
         tanim.textContent = kavram.tanim;
 
         const ornek = document.createElement("p");
-        ornek.className = "ornek";
+        ornek.className = "ornek gizli";
         const kalin = document.createElement("strong");
         kalin.textContent = "Örnek: ";
         ornek.appendChild(kalin);
         ornek.append(kavram.ornek);
 
+        const ornekDugmesi = document.createElement("button");
+        ornekDugmesi.textContent = "Örneği göster";
+        ornekDugmesi.addEventListener("click", function () {
+            const gizlendi = ornek.classList.toggle("gizli");
+            if (gizlendi) {
+                ornekDugmesi.textContent = "Örneği göster";
+            } else {
+                ornekDugmesi.textContent = "Örneği gizle";
+            }
+        });
+
         kart.appendChild(baslik);
         kart.appendChild(etiket);
         kart.appendChild(tanim);
+        kart.appendChild(ornekDugmesi);
         kart.appendChild(ornek);
         kartlar.appendChild(kart);
     });

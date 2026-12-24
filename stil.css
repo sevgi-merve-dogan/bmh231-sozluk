@@ -64,6 +64,10 @@ main {
     font-style: italic;
 }
 
+.gizli {
+    display: none;
+}
+
 footer {
     padding: 10px 20px;
     border-top: 2px solid black;
