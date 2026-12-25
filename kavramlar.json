@@ -108,7 +108,7 @@
     "terim": "Durum kodu",
     "ingilizce": "Status code",
     "hafta": 8,
-    "tanim": "Sunucunun isteğimize verdiği cevabın sonucunu anlatan üç haneli sayıdır. 2 ile başlayanlar başarılı, 4 ile başlayanlar istemci hatası, 5 ile başlayanlar sunucu hatası demektir.",
+    "tanim": "Bir web sayfasına girdiğimizde işlemin başarılı olup olmadığını veya bir sorun yaşanıp yaşanmadığını gösteren sayıdır.",
     "ornek": "Olmayan bir sayfaya girmeye çalıştığımızda sunucu 404 kodunu gönderir."
   },
   {
@@ -116,7 +116,7 @@
     "terim": "Duyarlı tasarım",
     "ingilizce": "Responsive design",
     "hafta": 8,
-    "tanim": "Bir web sayfasının telefon, tablet ve bilgisayar gibi farklı ekran boyutlarına uyum sağlamasıdır.",
+    "tanim": "Bir web sitesinin bilgisayar, tablet ve telefon gibi farklı ekran boyutlarına göre kendini ayarlamasıdır.",
     "ornek": "Bilgisayarda yan yana duran kartlar telefonda alt alta gelir."
   },
   {
@@ -220,7 +220,7 @@
     "terim": "SQL",
     "ingilizce": "Structured Query Language",
     "hafta": 12,
-    "tanim": "İlişkisel veritabanlarından veri okumak, eklemek, güncellemek ve silmek için kullanılan dildir.",
+    "tanim": "Veritabanındaki bilgileri eklemek, silmek, değiştirmek ve istediğimiz bilgilere ulaşmak için kullandığımız bir dildir.",
     "ornek": "SELECT terim FROM kavramlar WHERE hafta = 7; yazdığımızda 7. haftanın kavramları gelir."
   },
   {
@@ -228,15 +228,15 @@
     "terim": "Birincil anahtar",
     "ingilizce": "Primary key",
     "hafta": 12,
-    "tanim": "Bir tablodaki her satırı tek başına tanımlayan ve tekrar edemeyen sütundur.",
-    "ornek": "Öğrenci tablosunda öğrenci numarası birincil anahtar olabilir, çünkü iki öğrencinin numarası aynı olamaz."
+    "tanim": "Tablodaki her kaydı birbirinden ayırmamızı sağlayan bilgidir.",
+    "ornek": "İki öğrencinin adı aynı olabilir ama öğrenci numaraları farklıdır."
   },
   {
     "id": 30,
     "terim": "NoSQL",
     "ingilizce": "Not only SQL",
     "hafta": 12,
-    "tanim": "Verileri tablo dışında, örneğin JSON benzeri belgeler şeklinde saklayan veritabanlarının ortak adıdır.",
+    "tanim": "Bilgileri klasik tablolar yerine JSON gibi farklı şekillerde saklayabilen bir veritabanı türüdür.",
     "ornek": "MongoDB bir NoSQL veritabanıdır. Her kaydın alanları birbirinden farklı olabilir."
   }
 ]
